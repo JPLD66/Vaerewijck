@@ -7,23 +7,23 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/creativestrategy',
   title: 'Maarten Vaerewijck | Growth Partner for DTC Brands: Funnels, Ads & AI',
   description:
-    'Growth partner for DTC brands. I lead marketing and build it myself: funnels, ads, offers and AI workflows. Ran ads at 16x ROAS and took Prepper Disk to more orders than they could ship. Former CMO, direct response copywriter since 2019.',
+    'Growth partner for DTC brands. I lead marketing and build it myself: funnels, ads, offers and AI workflows. Ran ads at a 7-day average of 16x ROAS and took Prepper Disk to more orders than they could ship. Former CMO, direct response copywriter since 2019.',
   tagline: 'Growth partner for DTC brands',
   headline: 'I lead your marketing and build it myself.',
   subhead: 'Funnels, ads, offers and AI workflows. Strategy and hands-on execution from one person, measured in orders and profit.',
-  roles: ['Growth Partner', 'CMO & Head of Marketing', 'Funnel & Ad Strategist', 'AI Implementer'],
+  roles: ['Growth Partner', 'Former CMO', 'Funnel & Ad Strategist', 'AI Implementer'],
   location: 'Belgium',
   languages: 'Fluent in English and Dutch',
   lede:
-    "Most DTC owners have to choose: a strategist who hands off a deck, or freelancers who execute without the big picture. I do both. I've led marketing as CMO and head of marketing, and I still write the ads, build the funnels and fix the tracking myself. At Prepper Disk that combination produced ads running at 16x ROAS and grew orders so fast the team fell 500 orders behind. Then I helped them slow demand down without losing customer trust.",
+    "Most DTC owners have to choose: a strategist who hands off a deck, or freelancers who execute without the big picture. I do both. I've led marketing as CMO and interim CMO, and I still write the ads, build the funnels and fix the tracking myself. At Prepper Disk that combination produced a 7-day average of 16x ROAS and grew orders so fast the team fell 500 orders behind. Then I helped them slow demand down without losing customer trust.",
 };
 
 // Headline numbers shown in the results strip.
 export const stats = [
-  { value: '16x', label: 'ROAS for a week across three campaigns at Prepper Disk' },
+  { value: '16x', label: 'ROAS, 7-day average across three campaigns at Prepper Disk' },
   { value: '500', label: 'Orders backlogged after growth outpaced shipping' },
   { value: '$1M/day', label: 'Ad spend reached at a brand where I led marketing' },
-  { value: '+110%', label: 'Average order value lift from funnel optimization' },
+  { value: '$60 → $110', label: 'Average order value after funnel optimization' },
 ];
 
 // "What I do" cards.
@@ -31,12 +31,12 @@ export const services = [
   {
     title: 'More profit from every customer',
     tool: 'Funnels',
-    body: 'Offer, landing page or VSL, upsells, order bumps and email follow-up, planned and deployed. Result: +110% AOV and 5 new funnels in 10 months as CMO.',
+    body: 'Offer, landing page or VSL, upsells, order bumps and email follow-up, planned and deployed. Took AOV from $60 to $110 and launched 5 new funnels in 10 months as CMO.',
   },
   {
     title: 'Ads that pay for themselves',
     tool: 'Paid media & creative',
-    body: 'Scripts, statics and scenario ads for Meta and YouTube. Prove winners on Meta first, then scale them to channels like Reddit. Recently: 16x ROAS for a week across three campaigns.',
+    body: 'Scripts, statics and scenario ads for Meta and YouTube. Prove winners on Meta first, then scale them to channels like Reddit. Recently: a 7-day average of 16x ROAS across three campaigns.',
   },
   {
     title: 'Offers people want to buy',

@@ -3,7 +3,7 @@
 import sharp from 'sharp';
 
 const src = 'src/assets/favicon-source.png';
-const photo = 'src/assets/maarten.png';
+const photo = 'src/assets/headshot.png';
 
 async function icon(size, out) {
   const pad = Math.round(size * 0.06);
@@ -26,7 +26,7 @@ await sharp({ create: { width: 180, height: 180, channels: 3, background: '#ffff
 
 // Social share image: name and positioning on navy, photo on the right.
 const W = 1200, H = 630;
-const person = await sharp(photo).trim().resize({ height: 600 }).png().toBuffer();
+const person = await sharp(photo).resize({ height: 560 }).png().toBuffer();
 const { width: pw } = await sharp(person).metadata();
 const text = Buffer.from(`
 <svg width="${W}" height="${H}" xmlns="http://www.w3.org/2000/svg">
@@ -35,6 +35,7 @@ const text = Buffer.from(`
   </radialGradient></defs>
   <rect width="100%" height="100%" fill="#0a1628"/>
   <rect width="100%" height="100%" fill="url(#g)"/>
+  <circle cx="960" cy="330" r="260" fill="#e63946" fill-opacity="0.14"/>
   <rect x="80" y="150" width="64" height="6" fill="#e63946"/>
   <text x="80" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Maarten</text>
   <text x="80" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Vaerewijck</text>
@@ -43,7 +44,7 @@ const text = Buffer.from(`
   <text x="80" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#e63946">vaerewijck.com</text>
 </svg>`);
 await sharp(text)
-  .composite([{ input: person, left: W - pw - 40, top: H - 600 }])
+  .composite([{ input: person, left: Math.round(960 - pw / 2), top: H - 560 }])
   .jpeg({ quality: 85, mozjpeg: true })
   .toFile('public/og.jpg');
 

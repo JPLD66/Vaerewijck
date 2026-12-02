@@ -20,7 +20,7 @@ export const leadership: Client[] = [
   },
   {
     name: 'PureFlow / ImReadyCo',
-    role: 'Interim Head of Marketing',
+    role: 'Interim CMO',
     highlight: 'Crossed $1M/day in ad spend',
     points: ['Led marketing during the month the brand broke $1M a day in ad spend'],
   },

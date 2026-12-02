@@ -18,9 +18,9 @@ export const prepperDisk = {
     'Fixed the Meta pixel and mapped Add to Cart and Checkout events',
   ],
   outcome:
-    'Ads ran at 16x ROAS for a week. Sharp, steady growth followed: orders came in faster than the team could fulfil them and the backlog hit 500. I then helped them deliberately scale back with strategies that protect customer trust, because growth that breaks the promise to the customer is not growth.',
+    'Ads ran at 16x ROAS as a 7-day average. Sharp, steady growth followed: orders came in faster than the team could fulfil them and the backlog hit 500. I then helped them deliberately scale back with strategies that protect customer trust, because growth that breaks the promise to the customer is not growth.',
   metrics: [
-    { value: '16x', label: 'ROAS sustained for a week' },
+    { value: '16x', label: 'ROAS, 7-day average' },
     { value: '3', label: 'Winning campaigns, each with its own lander' },
     { value: '500', label: 'Order backlog from new demand' },
   ],
@@ -38,7 +38,7 @@ export const dariusLukas = {
   intro:
     'A 7-figure personal brand selling AI info products. I ran the marketing operation: offers, funnels, ad creative, email and the team.',
   wins: [
-    { stat: '+110%', label: 'AOV increase', desc: 'Upsells, order bumps, abandoned-cart flows and new copy' },
+    { stat: '$60 → $110', label: 'Average order value', desc: 'Upsells, order bumps, abandoned-cart flows and new copy' },
     { stat: '$66K', label: 'Best-ever launch', desc: 'On a jaded list whose previous best was $15K. Offer, copy and campaign by me' },
     { stat: '22%+', label: 'Conversion rate', desc: 'On 39 AI Buddies, a $197 product I conceived, strategized and wrote' },
     { stat: '2+', label: 'ROAS in Spanish', desc: 'A Spanish-language launch and funnel I proposed and set up' },

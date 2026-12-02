@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import portrait from '../assets/maarten.png';
+import portrait from '../assets/headshot.png';
 import { site } from '../data/site';
 ---
 <section class="hero" id="top">
@@ -21,7 +21,7 @@ import { site } from '../data/site';
       </div>
     </div>
     <div class="portrait hero-anim">
-      <Image src={portrait} alt="Portrait of Maarten Vaerewijck" widths={[320, 480, 720]} sizes="(max-width: 900px) 260px, 360px" loading="eager" fetchpriority="high" />
+      <Image src={portrait} alt="Portrait of Maarten Vaerewijck" widths={[240, 409]} sizes="(max-width: 900px) 220px, 340px" loading="eager" fetchpriority="high" />
     </div>
   </div>
 </section>
@@ -41,10 +41,21 @@ import { site } from '../data/site';
   .roles li:first-child { border-color: rgba(230,57,70,.5); background: rgba(230,57,70,.12); }
   .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 2.2rem; }
   .cta { display: flex; flex-wrap: wrap; gap: 0.8rem; }
-  .portrait img { width: auto; max-width: min(360px, 70vw); max-height: 520px; border-radius: 20px; }
+  .portrait { position: relative; display: grid; place-items: center; }
+  .portrait::before {
+    content: ''; position: absolute; inset: 8% 4% 0; border-radius: 50%;
+    background: radial-gradient(circle at 50% 45%, rgba(230,57,70,.35), rgba(230,57,70,.08) 55%, transparent 72%);
+    filter: blur(6px);
+  }
+  .portrait img {
+    position: relative; width: 340px;
+    -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 98%), linear-gradient(to left, transparent 0, #000 6%);
+    -webkit-mask-composite: source-in; mask-composite: intersect;
+    mask-image: linear-gradient(to bottom, #000 72%, transparent 98%), linear-gradient(to left, transparent 0, #000 6%);
+  }
   @media (max-width: 900px) {
     .hero-grid { grid-template-columns: 1fr; }
     .portrait { order: -1; }
-    .portrait img { max-height: 240px; }
+    .portrait img { width: 220px; }
   }
 </style>
