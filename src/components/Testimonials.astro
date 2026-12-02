@@ -1,0 +1,39 @@
+---
+import { testimonials } from '../data/testimonials';
+import { site } from '../data/site';
+---
+<section id="testimonials" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="tag">Social proof</p>
+      <h2 class="section-title">What clients say</h2>
+    </div>
+    <div class="grid">
+      {testimonials.map((t) => (
+        <figure class:list={['card', 'reveal', { featured: t.featured }]}>
+          <blockquote>“{t.quote}”</blockquote>
+          <figcaption>
+            <span class="avatar" aria-hidden="true">{t.name[0]}</span>
+            <span><strong>{t.name}</strong><br /><span class="title">{t.title}</span></span>
+          </figcaption>
+        </figure>
+      ))}
+    </div>
+    <p class="li reveal">Video testimonials on <a href={site.linkedin} target="_blank" rel="noopener">LinkedIn ↗</a></p>
+  </div>
+</section>
+
+<style>
+  .grid { columns: 2 340px; column-gap: 1.25rem; }
+  figure { break-inside: avoid; margin-bottom: 1.25rem; display: block; }
+  .featured { border-color: rgba(230,57,70,.35); background: linear-gradient(135deg, var(--bg-3), rgba(230,57,70,.10)); }
+  blockquote { font-style: italic; color: var(--text-2); }
+  figcaption { display: flex; gap: 0.8rem; align-items: center; margin-top: 1.2rem; font-size: 0.95rem; }
+  .avatar {
+    flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center;
+    background: linear-gradient(135deg, var(--accent), var(--accent-dark)); color: #fff; font-weight: 700;
+  }
+  .title { color: var(--muted); font-size: 0.85rem; }
+  .li { text-align: center; margin-top: 2rem; color: var(--muted); }
+  .li a { color: var(--accent-text); text-decoration: none; font-weight: 600; }
+</style>

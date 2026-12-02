@@ -1,0 +1,60 @@
+---
+import { leadership, clients } from '../data/clients';
+---
+<section id="work">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="tag">Track record</p>
+      <h2 class="section-title">Where I've moved the numbers</h2>
+      <p>Marketing leadership roles, plus a selection of the 7, 8 and 9-figure brands I've written and strategized for since 2019.</p>
+    </div>
+
+    <h3 class="sub reveal">Leadership</h3>
+    <div class="grid lead">
+      {leadership.map((c) => (
+        <article class="card reveal">
+          <p class="role">{c.role}</p>
+          <h4>{c.name}</h4>
+          <p class="hl">{c.highlight}</p>
+          <ul class="bullets">{c.points.map((p) => <li>{p}</li>)}</ul>
+        </article>
+      ))}
+    </div>
+
+    <h3 class="sub reveal">Selected clients</h3>
+    <div class="grid">
+      {clients.map((c) => (
+        <article class="card reveal">
+          <p class="role">{c.role}</p>
+          <h4>{c.name}</h4>
+          <p class="hl">{c.highlight}</p>
+          <ul class="bullets">{c.points.map((p) => <li>{p}</li>)}</ul>
+          {c.link && <a class="more" href={c.link.href} target="_blank" rel="noopener">{c.link.label} ↗</a>}
+        </article>
+      ))}
+    </div>
+
+    <aside class="fired reveal">
+      <h3>I fired Donald J. Trump 🌮</h3>
+      <p>Invited to strategize the online campaign for his NFT product launch in 2022. I shot TACO's proposal down and decided to stop writing for American conservatives altogether. My reputation no longer aligned with my beliefs.</p>
+    </aside>
+  </div>
+</section>
+
+<style>
+  .sub { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.14em; color: var(--muted); margin: 0 0 1rem; font-weight: 650; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 1.25rem; margin-bottom: 3rem; }
+  .lead .card { border-top: 3px solid var(--accent); }
+  .role { color: var(--accent-text); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  h4 { font-size: 1.3rem; margin: 0.35rem 0 0.2rem; }
+  .hl { color: var(--text); font-weight: 550; margin-bottom: 0.9rem; font-size: 0.95rem; }
+  .bullets { font-size: 0.95rem; }
+  .more { display: inline-block; margin-top: 1rem; color: var(--accent-text); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+  .more:hover { text-decoration: underline; }
+  .fired {
+    padding: clamp(1.5rem, 3vw, 2rem); border-radius: var(--radius); text-align: center;
+    background: linear-gradient(135deg, rgba(230,57,70,.16), var(--bg-2)); border: 1px solid rgba(230,57,70,.3);
+  }
+  .fired h3 { font-size: 1.3rem; margin-bottom: 0.5rem; }
+  .fired p { max-width: 44rem; margin-inline: auto; }
+</style>

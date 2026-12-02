@@ -1,0 +1,42 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../assets/microprepared-logo.png';
+const points = [
+  'Fast-act survival plans for home & outdoors',
+  'Digital printables & AI-powered tools',
+  'Based on merited survival guides & courses',
+  'Written under the pen name Martin Fernway',
+];
+---
+<section id="building">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="tag">Now building</p>
+      <h2 class="section-title">My own brand</h2>
+    </div>
+    <a href="https://microprepared.com" target="_blank" rel="noopener" class="mp reveal">
+      <div>
+        <h3>Microprepared <span aria-hidden="true">↗</span></h3>
+        <p>Under the pen name Martin Fernway, I founded a digital preparedness brand helping people and families worried about the near future with fast-act survival plans for home and outdoors. Digital creator using printables and AI tools, all based on actual merited survival guides and courses.</p>
+        <ul>{points.map((p) => <li>{p}</li>)}</ul>
+      </div>
+      <Image src={logo} alt="Microprepared logo" widths={[240, 400]} sizes="220px" class="logo" />
+    </a>
+  </div>
+</section>
+
+<style>
+  .mp {
+    display: grid; grid-template-columns: 1fr auto; gap: 2.5rem; align-items: center;
+    padding: clamp(1.75rem, 4vw, 3rem); border-radius: 18px; text-decoration: none;
+    background: #f5f4f0; border: 1px solid #e0ddd8; color: #4a5a6a; transition: transform 0.3s;
+  }
+  .mp:hover { transform: translateY(-4px); }
+  h3 { color: #1a2e44; font-family: Georgia, 'Times New Roman', serif; font-weight: 800; font-size: 1.7rem; margin-bottom: 0.8rem; }
+  h3 span { font-size: 0.7em; opacity: 0.7; }
+  ul { list-style: none; padding: 0; margin-top: 1.2rem; display: grid; gap: 0.5rem; }
+  li { padding-left: 1.6rem; position: relative; }
+  li::before { content: '✓'; position: absolute; left: 0; color: #b5342b; font-weight: 800; }
+  .logo { width: 220px; }
+  @media (max-width: 760px) { .mp { grid-template-columns: 1fr; } .logo { width: 180px; order: -1; } }
+</style>

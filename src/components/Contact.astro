@@ -1,0 +1,29 @@
+---
+import { site } from '../data/site';
+const year = new Date().getFullYear();
+---
+<section id="contact" class="contact">
+  <div class="container">
+    <p class="tag reveal">Get in touch</p>
+    <h2 class="section-title reveal">Let's grow something</h2>
+    <p class="sub reveal">Tell me where your brand is stuck: traffic, conversion, offer or team. I'll tell you honestly whether I can move it.</p>
+    <a href={`mailto:${site.email}`} class="mail reveal">{site.email}</a>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <p>© {year} {site.name} · Growth partner for DTC brands</p>
+  </div>
+</footer>
+
+<style>
+  .contact { text-align: center; }
+  .sub { max-width: 34rem; margin: 1rem auto 2.5rem; font-size: 1.15rem; }
+  .mail {
+    display: inline-block; font-size: clamp(1.05rem, 3.5vw, 1.5rem); font-weight: 600; color: var(--text);
+    text-decoration: none; padding: 1.1rem 2.2rem; border-radius: 14px; background: var(--bg-2);
+    border: 1px solid var(--border); transition: border-color 0.2s, transform 0.2s; word-break: break-all;
+  }
+  .mail:hover { border-color: var(--accent); transform: translateY(-3px); }
+  footer { border-top: 1px solid var(--border); padding-block: 2.5rem; text-align: center; color: var(--muted); font-size: 0.9rem; }
+</style>

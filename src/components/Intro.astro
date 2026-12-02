@@ -1,0 +1,28 @@
+---
+import { site, stats } from '../data/site';
+---
+<section class="intro" aria-label="About">
+  <div class="container">
+    <p class="lede reveal">{site.lede}</p>
+    <dl class="stats">
+      {stats.map((s) => (
+        <div class="stat reveal">
+          <dt>{s.label}</dt>
+          <dd>{s.value}</dd>
+        </div>
+      ))}
+    </dl>
+  </div>
+</section>
+
+<style>
+  .intro { padding-top: 1rem; }
+  .lede { font-size: clamp(1.1rem, 2.2vw, 1.35rem); line-height: 1.75; max-width: 52rem; color: var(--text-2); }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin-top: 3rem; }
+  .stat { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: 0.35rem;
+    padding: 1.4rem; border: 1px solid var(--border); border-radius: var(--radius); background: var(--bg-2); }
+  dd { margin: 0; font-size: clamp(1.6rem, 3vw, 2.1rem); font-weight: 800; color: var(--accent-text); letter-spacing: -0.02em; white-space: nowrap; }
+  dt { font-size: 0.9rem; color: var(--muted); }
+  @media (max-width: 900px) { .stats { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 480px) { .stats { grid-template-columns: 1fr; } }
+</style>

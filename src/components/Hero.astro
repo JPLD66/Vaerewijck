@@ -1,0 +1,50 @@
+---
+import { Image } from 'astro:assets';
+import portrait from '../assets/maarten.png';
+import { site } from '../data/site';
+---
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <p class="tag hero-anim">{site.tagline}</p>
+      <h1 class="hero-anim">{site.name}</h1>
+      <p class="pron hero-anim">({site.pronunciation})</p>
+      <p class="headline hero-anim">{site.headline}</p>
+      <p class="subhead hero-anim">{site.subhead}</p>
+      <ul class="roles hero-anim">
+        {site.roles.map((r) => <li>{r}</li>)}
+      </ul>
+      <p class="meta hero-anim">{site.location} · {site.languages}</p>
+      <div class="cta hero-anim">
+        <a href="#contact" class="btn btn-primary">Email me</a>
+        <a href="#work" class="btn btn-ghost">My work</a>
+      </div>
+    </div>
+    <div class="portrait hero-anim">
+      <Image src={portrait} alt="Portrait of Maarten Vaerewijck" widths={[320, 480, 720]} sizes="(max-width: 900px) 260px, 360px" loading="eager" fetchpriority="high" />
+    </div>
+  </div>
+</section>
+
+<style>
+  .hero { padding-block: clamp(3rem, 8vw, 6rem) clamp(2rem, 5vw, 4rem); }
+  .hero-grid { display: grid; grid-template-columns: 1fr auto; gap: clamp(2rem, 6vw, 5rem); align-items: center; }
+  h1 { font-size: clamp(2.6rem, 7.5vw, 5.2rem); font-weight: 800; letter-spacing: -0.035em; }
+  .pron { color: var(--muted); font-style: italic; margin: 0.4rem 0 1.6rem; }
+  .headline { color: var(--text); font-size: clamp(1.35rem, 2.8vw, 1.85rem); font-weight: 700; letter-spacing: -0.02em; line-height: 1.3; }
+  .subhead { margin: 0.6rem 0 1.6rem; max-width: 36rem; font-size: 1.05rem; }
+  .roles { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 1.6rem; }
+  .roles li {
+    padding: 0.35rem 0.85rem; font-size: 0.85rem !important; border: 1px solid var(--border); border-radius: 999px;
+    color: var(--text); font-weight: 550; font-size: 0.95rem; background: rgba(255,255,255,0.03);
+  }
+  .roles li:first-child { border-color: rgba(230,57,70,.5); background: rgba(230,57,70,.12); }
+  .meta { color: var(--muted); font-size: 0.95rem; margin-bottom: 2.2rem; }
+  .cta { display: flex; flex-wrap: wrap; gap: 0.8rem; }
+  .portrait img { width: auto; max-width: min(360px, 70vw); max-height: 520px; border-radius: 20px; }
+  @media (max-width: 900px) {
+    .hero-grid { grid-template-columns: 1fr; }
+    .portrait { order: -1; }
+    .portrait img { max-height: 240px; }
+  }
+</style>

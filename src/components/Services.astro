@@ -1,0 +1,30 @@
+---
+import { services, pastResults } from '../data/site';
+---
+<section id="services" class="alt">
+  <div class="container">
+    <div class="section-head reveal">
+      <p class="tag">What I do</p>
+      <h2 class="section-title">What you get</h2>
+      <p>I deploy funnels and ads, advise on product marketing, and implement AI. One person owns the plan and the execution, so nothing gets lost in a handoff.</p>
+    </div>
+    <div class="grid">
+      {services.map((s, i) => (
+        <article class="card reveal">
+          <span class="num">{s.tool}</span>
+          <h3>{s.title}</h3>
+          <p>{s.body}</p>
+        </article>
+      ))}
+    </div>
+    <p class="past reveal">{pastResults}</p>
+  </div>
+</section>
+
+<style>
+  .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+  .num { color: var(--accent-text); font-weight: 700; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; }
+  h3 { font-size: 1.35rem; margin: 0.5rem 0 0.6rem; }
+  .past { margin-top: 2rem; color: var(--muted); font-size: 0.95rem; max-width: 50rem; }
+  @media (max-width: 720px) { .grid { grid-template-columns: 1fr; } }
+</style>
