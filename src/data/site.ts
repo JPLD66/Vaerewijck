@@ -7,7 +7,7 @@ export const site = {
   linkedin: 'https://www.linkedin.com/in/creativestrategy',
   title: 'Maarten Vaerewijck | Growth Partner for DTC Brands: Funnels, Ads & AI',
   description:
-    'Growth partner for DTC brands. I lead marketing and build it myself: funnels, ads, offers and AI workflows. Ran ads at a 7-day average of 16x ROAS and took Prepper Disk to more orders than they could ship. Former CMO, direct response copywriter since 2019.',
+    'Growth partner for DTC brands. I lead marketing and build it myself: funnels, ads, offers and AI workflows. Turned $14.6K of ad spend into $164K in sales (11x ROAS) and took Prepper Disk to more orders than they could ship. Former CMO, direct response copywriter since 2019.',
   tagline: 'Growth partner for DTC brands',
   headline: 'I lead your marketing and build it myself.',
   subhead: 'Funnels, ads, offers and AI workflows. Strategy and hands-on execution from one person, measured in orders and profit.',
@@ -15,12 +15,12 @@ export const site = {
   location: 'Belgium',
   languages: 'Fluent in English and Dutch',
   lede:
-    "Most DTC owners have to choose: a strategist who hands off a deck, or freelancers who execute without the big picture. I do both. I've led marketing as CMO and interim CMO, and I still write the ads, build the funnels and fix the tracking myself. At Prepper Disk that combination produced a 7-day average of 16x ROAS and grew orders so fast the team fell 500 orders behind. Then I helped them slow demand down without losing customer trust.",
+    "Most DTC owners have to choose: a strategist who hands off a deck, or freelancers who execute without the big picture. I do both. I've led marketing as CMO and interim CMO, and I still write the ads, build the funnels and fix the tracking myself. At Prepper Disk that combination turned $14.6K of ad spend into $164K in sales and grew orders so fast the team fell 500 orders behind. Then I helped them slow demand down without losing customer trust.",
 };
 
 // Headline numbers shown in the results strip.
 export const stats = [
-  { value: '16x', label: 'ROAS, 7-day average across three campaigns at Prepper Disk' },
+  { value: '$164K', label: 'In sales from $14.6K ad spend. 11x ROAS across three campaigns at Prepper Disk' },
   { value: '500', label: 'Orders backlogged after growth outpaced shipping' },
   { value: '$1M/day', label: 'Ad spend reached at a brand where I led marketing' },
   { value: '$60 → $110', label: 'Average order value after funnel optimization' },
@@ -36,7 +36,7 @@ export const services = [
   {
     title: 'Ads that pay for themselves',
     tool: 'Paid media & creative',
-    body: 'Scripts, statics and scenario ads for Meta and YouTube. Prove winners on Meta first, then scale them to channels like Reddit. Recently: a 7-day average of 16x ROAS across three campaigns.',
+    body: 'Scripts, statics and scenario ads for Meta and YouTube. Prove winners on Meta first, then scale them to channels like Reddit. Recently: 11x ROAS across three campaigns, $164K in sales from $14.6K spend.',
   },
   {
     title: 'Offers people want to buy',

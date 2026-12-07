@@ -18,9 +18,9 @@ export const prepperDisk = {
     'Fixed the Meta pixel and mapped Add to Cart and Checkout events',
   ],
   outcome:
-    'Ads ran at 16x ROAS as a 7-day average. Sharp, steady growth followed: orders came in faster than the team could fulfil them and the backlog hit 500. I then helped them deliberately scale back with strategies that protect customer trust, because growth that breaks the promise to the customer is not growth.',
+    '$14.6K in ad spend brought in $164K in sales: 603 orders at 11x ROAS. Sharp, steady growth followed: orders came in faster than the team could fulfil them and the backlog hit 500. I then helped them deliberately scale back with strategies that protect customer trust, because growth that breaks the promise to the customer is not growth.',
   metrics: [
-    { value: '16x', label: 'ROAS, 7-day average' },
+    { value: '11x', label: 'ROAS: $164K in sales from $14.6K spend' },
     { value: '3', label: 'Winning campaigns, each with its own lander' },
     { value: '500', label: 'Order backlog from new demand' },
   ],

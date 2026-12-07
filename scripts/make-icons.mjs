@@ -40,7 +40,7 @@ const text = Buffer.from(`
   <text x="80" y="250" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Maarten</text>
   <text x="80" y="330" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Vaerewijck</text>
   <text x="80" y="405" font-family="DejaVu Sans, Arial, sans-serif" font-size="30" fill="#b8c5d6">Growth partner for DTC brands</text>
-  <text x="80" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#7a8a9e">Funnels · Ads · Offers · AI  |  16x ROAS</text>
+  <text x="80" y="450" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" fill="#7a8a9e">Funnels · Ads · Offers · AI  |  11x ROAS</text>
   <text x="80" y="540" font-family="DejaVu Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#e63946">vaerewijck.com</text>
 </svg>`);
 await sharp(text)
