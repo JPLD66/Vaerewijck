@@ -1,8 +1,8 @@
 name: Deploy to GitHub Pages
 
+# Paused: the original site is served from the branch root for now.
+# Run this manually (Actions tab) once Pages > Source is set to "GitHub Actions".
 on:
-  push:
-    branches: [claude/create-about-me-website-ZDL7B, main]
   workflow_dispatch:
 
 permissions:
